@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>Pinpoint</string>
+    <key>CFBundleDisplayName</key>
+    <string>Pinpoint</string>
+    <key>CFBundleIdentifier</key>
+    <string>bio.stephane.pinpoint</string>
+    <key>CFBundleExecutable</key>
+    <string>Pinpoint</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <!-- Menubar-only: no Dock icon, no main window. -->
+    <key>LSUIElement</key>
+    <true/>
+    <!-- Screen Recording is granted via TCC on first capture (no plist key needed). -->
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Pinpoint transcribes your spoken feedback into notes.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>Pinpoint turns your spoken feedback into text on-device.</string>
+</dict>
+</plist>
